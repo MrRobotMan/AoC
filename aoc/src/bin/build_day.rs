@@ -237,7 +237,8 @@ fn main() {{
 }}
 
 fn parse<S: AsRef<std::path::Path> + std::fmt::Display>(input: S) -> Vec<String> {{
-    puzlib::read_lines(input)
+    let reader = puzlib::FileReader::new(input);
+    reader.lines().collect()
 }}
 
 fn part1(_model: &[String]) -> String {{
