@@ -25,7 +25,7 @@ impl Runner for AocDay {
     fn parse(&mut self) {
         self.tree = Rc::new(Dir::new(None));
         let mut cwd = self.tree.clone();
-        for line in aoc::read_lines(&self.input) {
+        for line in puzlib::read_lines(&self.input) {
             let words = line.split(' ').collect::<Vec<&str>>();
             match (words[0], words[1]) {
                 ("$", "ls") => continue,

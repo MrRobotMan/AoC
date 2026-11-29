@@ -1,11 +1,7 @@
 use std::{collections::HashSet, str::FromStr};
 
-use aoc::{
-    measure::CARDINALS,
-    read_lines,
-    runner::{output, Runner},
-    Vec2D,
-};
+use aoc::{runner::{output, Runner}, measure::CARDINALS, Vec2D};
+use puzlib::read_lines;
 
 #[derive(Default)]
 pub struct AocDay {

@@ -1,10 +1,7 @@
 use std::{collections::HashSet, num::ParseIntError};
 
-use aoc::{
-    read_lines,
-    runner::{output, Runner},
-    Vec2D,
-};
+use aoc::runner::{output, Runner};
+use puzlib::{Vec2D, read_lines};
 
 #[derive(Default)]
 pub struct AocDay {

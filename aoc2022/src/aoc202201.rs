@@ -21,7 +21,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.calories = aoc::read_number_records(&self.input);
+        self.calories = puzlib::read_number_records(&self.input);
     }
 
     fn part1(&mut self) -> String {

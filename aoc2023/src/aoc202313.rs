@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.patterns = aoc::contents(&self.input)
+        self.patterns = puzlib::contents(&self.input)
             .split("\n\n")
             .map(Pattern::new)
             .collect();

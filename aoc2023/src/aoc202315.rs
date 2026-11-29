@@ -21,7 +21,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.initialization = aoc::read_line(&self.input)
+        self.initialization = puzlib::read_line(&self.input)
             .split(|c| c == &',')
             .map(Step::new)
             .collect();

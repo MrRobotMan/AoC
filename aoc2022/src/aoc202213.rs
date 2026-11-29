@@ -22,7 +22,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.packets = aoc::read_string_records(&self.input)
+        self.packets = puzlib::read_string_records(&self.input)
             .iter()
             .map(|pair| {
                 let (left, right) = pair.split_once('\n').unwrap();

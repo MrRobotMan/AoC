@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.grid = aoc::read_grid(&self.input);
+        self.grid = puzlib::read_grid(&self.input);
     }
 
     fn part1(&mut self) -> String {

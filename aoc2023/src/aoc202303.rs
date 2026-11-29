@@ -1,9 +1,7 @@
 use std::collections::HashMap;
 
-use aoc::{
-    read_lines,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_lines;
 
 #[derive(Debug, Default, PartialEq)]
 pub struct AocDay {

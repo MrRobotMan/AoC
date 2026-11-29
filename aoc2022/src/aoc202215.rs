@@ -25,7 +25,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for line in aoc::read_lines(&self.input) {
+        for line in puzlib::read_lines(&self.input) {
             if let Some((sensor, beacon)) = line.split_once(':') {
                 let sensor = extract_coords(sensor);
                 let beacon = extract_coords(beacon);

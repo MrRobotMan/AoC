@@ -29,7 +29,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        let lines = aoc::read_lines(&self.input);
+        let lines = puzlib::read_lines(&self.input);
         self.size = (lines.len() as i32, lines[0].len() as i32);
         for (row, line) in lines.into_iter().enumerate() {
             for (col, chr) in line.chars().enumerate() {

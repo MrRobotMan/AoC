@@ -1,7 +1,5 @@
-use aoc::{
-    read_grid_records,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_grid_records;
 
 #[derive(Default)]
 pub struct AocDay {

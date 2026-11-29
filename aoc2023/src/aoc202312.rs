@@ -24,7 +24,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.records = aoc::read_lines(&self.input)
+        self.records = puzlib::read_lines(&self.input)
             .iter()
             .map(|l| l.into())
             .collect();

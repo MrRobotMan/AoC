@@ -1,9 +1,7 @@
 use std::collections::{HashMap, VecDeque};
 
-use aoc::{
-    read_grid,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_grid;
 
 #[derive(Default)]
 pub struct AocDay {

@@ -1,7 +1,4 @@
-use aoc::{
-    runner::{output, Runner},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, Dir, Vec2D};
 use pathfinding::prelude::dijkstra;
 use std::{collections::HashMap, hash::Hash};
 
@@ -31,7 +28,7 @@ impl Runner for AocDay {
 
     fn parse(&mut self) {
         self.groves.push(
-            aoc::read_grid(&self.input)
+            puzlib::read_grid(&self.input)
                 .iter()
                 .enumerate()
                 .flat_map(|(r, line)| {

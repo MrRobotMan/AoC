@@ -21,7 +21,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.encrypted_coordinates = aoc::read_numbers(&self.input)
+        self.encrypted_coordinates = puzlib::read_numbers(&self.input)
             .into_iter()
             .enumerate()
             .collect();

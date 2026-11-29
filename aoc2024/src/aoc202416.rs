@@ -1,12 +1,7 @@
 use std::{collections::HashSet, str::FromStr};
 
-use aoc::{
-    measure::CARDINALS,
-    read_grid_to_map,
-    runner::{output, Runner},
-    search::{dijkstra, Weighted},
-    Vec2D,
-};
+use aoc::{runner::{output, Runner}, measure::CARDINALS, search::dijkstra, search::Weighted, Vec2D};
+use puzlib::read_grid_to_map;
 use pathfinding::prelude::astar_bag;
 
 #[derive(Default)]

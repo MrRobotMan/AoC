@@ -1,10 +1,6 @@
 use std::str::FromStr;
 
-use aoc::{
-    measure::Vec2D,
-    runner::{output, Runner},
-    Dir,
-};
+use aoc::{runner::{output, Runner}, measure::Vec2D, Dir};
 
 #[derive(Default)]
 pub struct AocDay {
@@ -27,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.instructions = aoc::read_lines(&self.input)
+        self.instructions = puzlib::read_lines(&self.input)
             .iter()
             .map(|l| l.parse().unwrap())
             .collect();

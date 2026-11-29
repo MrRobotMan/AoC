@@ -1,7 +1,5 @@
-use aoc::{
-    read_number_lists,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_number_lists;
 
 #[derive(Default)]
 pub struct AocDay {

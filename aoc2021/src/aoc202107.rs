@@ -1,7 +1,5 @@
-use aoc::{
-    read_line_record,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_line_record;
 
 #[derive(Default)]
 pub struct AocDay {

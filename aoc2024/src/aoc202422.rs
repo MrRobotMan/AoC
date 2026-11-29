@@ -1,7 +1,5 @@
-use aoc::{
-    read_numbers,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_numbers;
 use std::collections::{HashMap, HashSet};
 
 #[derive(Default)]

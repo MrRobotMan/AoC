@@ -1,7 +1,5 @@
-use aoc::{
-    runner::{output, Runner},
-    Vec3D,
-};
+use aoc::runner::{output, Runner};
+use puzlib::Vec3D;
 
 use itertools::Itertools;
 
@@ -28,7 +26,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.hailstones = aoc::read_lines(&self.input)
+        self.hailstones = puzlib::read_lines(&self.input)
             .iter()
             .map(|l| l.into())
             .collect();

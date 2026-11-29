@@ -1,9 +1,6 @@
 use std::{collections::HashMap, fmt::Display};
 
-use aoc::{
-    runner::{output, Runner},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, Dir, Vec2D};
 
 use pathfinding::directed::dijkstra::dijkstra;
 
@@ -28,7 +25,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.map = aoc::read_grid(&self.input).into();
+        self.map = puzlib::read_grid(&self.input).into();
     }
 
     fn part1(&mut self) -> String {

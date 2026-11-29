@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        let lines = aoc::read_grid(&self.input);
+        let lines = puzlib::read_grid(&self.input);
         self.grid.height = lines.len();
         self.grid.width = lines[0].len();
         for (row, line) in lines.iter().enumerate() {

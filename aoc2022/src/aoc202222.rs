@@ -1,9 +1,6 @@
 use std::collections::HashMap;
 
-use aoc::{
-    runner::{output, Runner},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, Dir, Vec2D};
 
 const EDGE: i64 = if cfg!(test) { 4 } else { 50 }; // Edge size of the cube face
 
@@ -31,7 +28,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        let mut lines = aoc::read_lines(&self.input);
+        let mut lines = puzlib::read_lines(&self.input);
         let instructions = lines.pop().unwrap();
         self.height = lines.len() as i64;
         self.width = lines.iter().map(|r| r.len()).max().unwrap() as i64;

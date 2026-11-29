@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.blueprints = aoc::read_lines(&self.input)
+        self.blueprints = puzlib::read_lines(&self.input)
             .iter()
             .map(|l| {
                 let (name, blueprint) = l.split_once(": ").unwrap();

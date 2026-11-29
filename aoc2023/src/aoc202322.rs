@@ -32,7 +32,7 @@ impl Runner for AocDay {
         let mut max_x = i64::MIN;
         let mut min_y = i64::MAX;
         let mut max_y = i64::MIN;
-        for line in aoc::read_lines(&self.input) {
+        for line in puzlib::read_lines(&self.input) {
             let brick: Brick = line.parse().unwrap();
             min_x = min_x.min(brick.start.0).min(brick.end.0);
             max_x = max_x.max(brick.start.0).max(brick.end.0);

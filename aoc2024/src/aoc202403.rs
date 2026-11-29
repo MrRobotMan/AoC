@@ -1,7 +1,5 @@
-use aoc::{
-    contents,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::contents;
 use regex::Regex;
 
 #[derive(Default)]

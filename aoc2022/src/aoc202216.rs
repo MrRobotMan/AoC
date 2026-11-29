@@ -29,7 +29,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for line in aoc::read_lines(&self.input).iter() {
+        for line in puzlib::read_lines(&self.input).iter() {
             let (flow, connections) = line.split_once(';').unwrap();
             let (valve, rate) = flow.split_once('=').unwrap();
             let rate = rate.parse().unwrap();

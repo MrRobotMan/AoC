@@ -25,7 +25,7 @@ impl Runner for AocDay {
         let mut max_col = 0;
         let mut max_row = 0;
         let mut rocks = Vec::new();
-        for path in aoc::read_lines(&self.input) {
+        for path in puzlib::read_lines(&self.input) {
             let mut v = Vec::new();
             for turn in path.split(" -> ") {
                 if let Some((col, row)) = turn.split_once(',') {

@@ -22,7 +22,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for line in aoc::read_lines(&self.input) {
+        for line in puzlib::read_lines(&self.input) {
             self.rounds.push({
                 let mut chars = line.chars();
                 (

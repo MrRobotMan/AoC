@@ -2,9 +2,8 @@ use core::panic;
 use pathfinding::prelude::dijkstra;
 use std::collections::HashMap;
 
-use aoc::runner::{output, Runner};
-use aoc::Vec2D;
-use aoc::{read_grid_to_map, CARDINALS};
+use aoc::{runner::{output, Runner}, Vec2D, CARDINALS};
+use puzlib::read_grid_to_map;
 
 #[derive(Default)]
 pub struct AocDay {

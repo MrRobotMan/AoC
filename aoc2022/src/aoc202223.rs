@@ -3,10 +3,8 @@ use std::{
     ops::RangeInclusive,
 };
 
-use aoc::{
-    runner::{output, Runner},
-    Vec2D,
-};
+use aoc::runner::{output, Runner};
+use puzlib::Vec2D;
 
 #[derive(Default)]
 pub struct AocDay {
@@ -29,7 +27,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.elf_locations = aoc::read_grid(&self.input)
+        self.elf_locations = puzlib::read_grid(&self.input)
             .iter()
             .enumerate()
             .flat_map(|(r, line)| {

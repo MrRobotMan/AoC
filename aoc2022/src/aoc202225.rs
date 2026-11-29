@@ -21,7 +21,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.burners = aoc::read_lines(&self.input);
+        self.burners = puzlib::read_lines(&self.input);
     }
 
     fn part1(&mut self) -> String {

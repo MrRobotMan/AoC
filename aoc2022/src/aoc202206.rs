@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.signal = aoc::read_line(&self.input);
+        self.signal = puzlib::read_line(&self.input);
     }
 
     fn part1(&mut self) -> String {

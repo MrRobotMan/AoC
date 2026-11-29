@@ -1,9 +1,6 @@
 use std::collections::{HashMap, HashSet, VecDeque};
 
-use aoc::{
-    runner::{output, Runner},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, Dir, Vec2D};
 
 use itertools::Itertools;
 use pathfinding::directed::bfs::bfs;
@@ -34,7 +31,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for line in aoc::read_grid(&self.input) {
+        for line in puzlib::read_grid(&self.input) {
             self.trails
                 .push(line.iter().map(|c| c.into()).collect::<Vec<_>>());
         }

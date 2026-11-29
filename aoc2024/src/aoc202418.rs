@@ -1,8 +1,5 @@
-use aoc::{
-    read_lines,
-    runner::{output, Runner},
-    Vec2D, CARDINALS,
-};
+use aoc::{runner::{output, Runner}, Vec2D, CARDINALS};
+use puzlib::read_lines;
 use pathfinding::prelude::bfs;
 
 #[derive(Default)]

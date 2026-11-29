@@ -23,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.monkeys = aoc::read_lines(&self.input)
+        self.monkeys = puzlib::read_lines(&self.input)
             .iter()
             .map(|line| {
                 let (id, steps) = line.split_once(": ").unwrap();

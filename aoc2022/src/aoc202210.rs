@@ -22,7 +22,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.instructions = aoc::read_lines(&self.input)
+        self.instructions = puzlib::read_lines(&self.input)
             .into_iter()
             .map(|line| match line.split_once(' ') {
                 None => Instruction::Noop,

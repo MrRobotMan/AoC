@@ -1,7 +1,5 @@
-use aoc::{
-    runner::{output, Runner},
-    Vec3D,
-};
+use aoc::runner::{output, Runner};
+use puzlib::Vec3D;
 use std::collections::{HashSet, VecDeque};
 
 #[derive(Default)]
@@ -25,7 +23,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.cubes = aoc::read_lines(&self.input)
+        self.cubes = puzlib::read_lines(&self.input)
             .iter()
             .map(|l| l.split(',').map(|p| p.parse().unwrap()).collect())
             .collect();

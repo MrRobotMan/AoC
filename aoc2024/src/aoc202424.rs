@@ -1,10 +1,8 @@
 use core::panic;
 use std::collections::HashMap;
 
-use aoc::{
-    read_lines,
-    runner::{Runner, output},
-};
+use aoc::runner::{Runner, output};
+use puzlib::read_lines;
 
 #[derive(Default)]
 pub struct AocDay {

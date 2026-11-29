@@ -1,9 +1,7 @@
 use std::{collections::HashMap, sync::LazyLock};
 
-use aoc::{
-    read_lines,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_lines;
 use itertools::Itertools;
 use pathfinding::prelude::astar_bag_collect;
 

@@ -1,9 +1,7 @@
 use std::{cmp::Ordering, fmt::Display};
 
-use aoc::{
-    read_lines,
-    runner::{output, Runner},
-};
+use aoc::runner::{output, Runner};
+use puzlib::read_lines;
 
 #[derive(Default)]
 pub struct AocDay {

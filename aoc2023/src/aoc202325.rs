@@ -27,7 +27,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for line in aoc::read_lines(&self.input) {
+        for line in puzlib::read_lines(&self.input) {
             let (part, connected) = line.split_once(": ").unwrap();
             self.vertices.insert(part.into());
             for conn in connected.split_ascii_whitespace() {

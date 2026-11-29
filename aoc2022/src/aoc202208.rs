@@ -23,7 +23,7 @@ impl Runner for AocDay {
     fn parse(&mut self) {
         let mut rows = Vec::new();
         let mut columns = Vec::new();
-        for (r, row) in aoc::read_lines(&self.input).iter().enumerate() {
+        for (r, row) in puzlib::read_lines(&self.input).iter().enumerate() {
             rows.push(Vec::new());
             for (c, val) in row.chars().enumerate() {
                 if r == 0 {

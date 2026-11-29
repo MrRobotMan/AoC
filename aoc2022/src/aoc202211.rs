@@ -24,7 +24,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        self.monkeys = aoc::read_string_records(&self.input)
+        self.monkeys = puzlib::read_string_records(&self.input)
             .iter()
             .map(|m| m.into())
             .collect();

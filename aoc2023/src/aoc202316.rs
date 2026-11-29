@@ -3,10 +3,7 @@ use std::{
     fmt::Display,
 };
 
-use aoc::{
-    runner::{output, Runner},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, Dir, Vec2D};
 
 #[derive(Default)]
 pub struct AocDay {
@@ -30,7 +27,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        for (row, line) in aoc::read_lines(&self.input).iter().enumerate() {
+        for (row, line) in puzlib::read_lines(&self.input).iter().enumerate() {
             for (col, chr) in line.chars().enumerate() {
                 self.grid.insert(Vec2D(row as i32, col as i32), chr.into());
                 self.size = Vec2D(row as i32 + 1, col as i32 + 1);

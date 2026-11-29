@@ -1,10 +1,6 @@
 use std::collections::{HashMap, HashSet};
 
-use aoc::{
-    runner::{output, Runner},
-    search::{Graph, Searcher},
-    Dir, Vec2D,
-};
+use aoc::{runner::{output, Runner}, search::Graph, search::Searcher, Dir, Vec2D};
 
 #[derive(Default)]
 pub struct AocDay {
@@ -30,7 +26,7 @@ impl Runner for AocDay {
     }
 
     fn parse(&mut self) {
-        let lines = aoc::read_grid(&self.input);
+        let lines = puzlib::read_grid(&self.input);
         self.garden.width = lines[0].len() as i64;
         self.garden.height = lines[1].len() as i64;
         if self.steps == 0 {

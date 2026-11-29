@@ -1,9 +1,7 @@
 use std::collections::{HashMap, HashSet};
 
-use aoc::{
-    CARDINALS, Vec2D, read_grid_numbers,
-    runner::{Runner, output},
-};
+use aoc::{runner::{Runner, output}, CARDINALS, Vec2D};
+use puzlib::read_grid_numbers;
 
 #[derive(Default)]
 pub struct AocDay {
