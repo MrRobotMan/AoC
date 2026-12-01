@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["aoc","aoc2021", "aoc2022", "aoc2023", "aoc2024", "aoc2025"]
+members = ["aoc","aoc2021", "aoc2022", "aoc2023", "aoc2024", "aoc2025", "aoc2026"]
 
 [workspace.dependencies]
 puzlib = { git = "https://github.com/MrRobotMan/puzlib", version = "0.1.0" }
