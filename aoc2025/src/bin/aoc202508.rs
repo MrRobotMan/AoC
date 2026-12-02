@@ -18,19 +18,17 @@ type Points = BinaryHeap<Reverse<(MinNonNan, Vec3D<usize>, Vec3D<usize>)>>;
 fn parse<S: AsRef<std::path::Path> + std::fmt::Display>(input: S) -> (Points, Vec<Vec3D<usize>>) {
     let mut heap = BinaryHeap::new();
     let mut boxes = vec![];
-    let mut cur = 1;
     let points = read_number_lists::<S, usize>(input, ",")
         .iter()
         .map(|p| Vec3D(p[0], p[1], p[2]))
         .collect::<Vec<_>>();
-    for point in &points[..points.len() - 1] {
+    for (cur, point) in (1..).zip(points[..points.len() - 1].iter()) {
         boxes.push(*point);
         for other in &points[cur..] {
             let p = point.map(|v| v as i32);
             let o = other.map(|v| v as i32);
             heap.push(Reverse((MinNonNan(p.distance_to(o)), *point, *other)))
         }
-        cur += 1;
     }
     boxes.push(*points.last().unwrap());
     (heap, boxes)

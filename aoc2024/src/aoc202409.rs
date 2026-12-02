@@ -1,6 +1,6 @@
 use std::{collections::HashMap, ops::Range};
 
-use aoc::runner::{output, Runner};
+use aoc::runner::{Runner, output};
 use puzlib::read_line;
 
 #[derive(Default)]
@@ -99,7 +99,7 @@ fn fragment(open_ranges: &[Range<usize>], files: &mut HashMap<Range<usize>, usiz
 
 fn defrag(mut open_ranges: Vec<Range<usize>>, files: &mut HashMap<Range<usize>, usize>) {
     let mut ranges = files.keys().cloned().collect::<Vec<_>>();
-    ranges.sort_by(|l, r| r.end.cmp(&l.end));
+    ranges.sort_by_key(|r| std::cmp::Reverse(r.end));
     'placed: for range in ranges {
         for idx in 0..open_ranges.len() {
             let open = &mut open_ranges[idx];

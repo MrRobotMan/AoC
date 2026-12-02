@@ -37,7 +37,7 @@ fn get_pairs(tiles: &[Vec2D<i64>]) -> (Vec2D<i64>, Vec2D<i64>) {
         .choose(2)
         .map(|p| (p[0], p[1], p[0].manhattan(p[1])))
         .collect::<Vec<_>>();
-    pairs.sort_by(|l, r| r.2.cmp(&l.2));
+    pairs.sort_by_key(|r| std::cmp::Reverse(r.2));
     let perimeter = perimeter(tiles);
     for (a, b, _) in pairs.iter() {
         if is_green(a, b, &perimeter, min_col) {
