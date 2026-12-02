@@ -8,3 +8,6 @@ puzlib = {workspace=true}
 
 [[bin]]
 name = "aoc202601"
+
+[[bin]]
+name = "aoc202602"
