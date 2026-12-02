@@ -5,3 +5,6 @@ edition = "2024"
 
 [dependencies]
 puzlib = {workspace=true}
+
+[[bin]]
+name = "aoc202601"
