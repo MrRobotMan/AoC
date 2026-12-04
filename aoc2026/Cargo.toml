@@ -14,3 +14,6 @@ name = "aoc202602"
 
 [[bin]]
 name = "aoc202603"
+
+[[bin]]
+name = "aoc202604"
