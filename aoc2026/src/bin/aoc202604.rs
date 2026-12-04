@@ -16,17 +16,18 @@ fn part1(model: &[String]) -> usize {
     model.iter().map(instruction).sum::<usize>()
 }
 
-fn part2(_model: &[String]) -> String {
-    "Unsolved".into()
+fn part2(model: &[String]) -> usize {
+    let barcode = model.iter().cloned().collect::<String>();
+    instruction(barcode)
 }
 
-fn instruction<S: AsRef<str>>(pattern: S) -> usize {
-    let pat = pattern.as_ref().chars().collect::<Vec<_>>();
+fn instruction<S: AsRef<str>>(barcode: S) -> usize {
+    let barcode = barcode.as_ref().chars().collect::<Vec<_>>();
     let mut instructions = 0;
     'outer: loop {
         instructions += 1;
         let mut buckets = vec!['?'; instructions];
-        for (i, c) in pat.iter().enumerate() {
+        for (i, c) in barcode.iter().enumerate() {
             let c = *c;
             let index = i % instructions;
             if buckets[index] == '?' && c != '?' {
@@ -57,6 +58,16 @@ mod test {
         let expected = 2;
         let model = parse("?rv");
         let actual = part1(&model);
+        assert_eq!(expected, actual);
+    }
+
+    #[test]
+    fn test_example2() {
+        let expected = 16;
+        let model = parse(
+            "rro??\n?g\n?g???\n??r?????\n??g?\n??\nyy?v?o\n???v\nb?g??\n?y??v?or\n????r?o\n??\n?????\n?r??v?r",
+        );
+        let actual = part2(&model);
         assert_eq!(expected, actual);
     }
 }
