@@ -236,16 +236,18 @@ fn main() {{
     println!("Part 2: {{}}", part2(&model));
 }}
 
-fn parse<S: AsRef<std::path::Path> + std::fmt::Display>(input: S) -> Vec<String> {{
+type ModelItem = String;
+
+fn parse<S: AsRef<std::path::Path> + std::fmt::Display>(input: S) -> Vec<ModelItem> {{
     let reader = puzlib::FileReader::new(input);
-    reader.lines().collect()
+    reader.lines().map(|s| s.to_string()).collect()
 }}
 
-fn part1(_model: &[String]) -> String {{
+fn part1(_model: &[ModelItem]) -> String {{
     "Unsolved".into()
 }}
 
-fn part2(_model: &[String]) -> String {{
+fn part2(_model: &[ModelItem]) -> String {{
     "Unsolved".into()
 }}
 
