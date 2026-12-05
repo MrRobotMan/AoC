@@ -72,7 +72,7 @@ impl Apply for usize {
                 .replace(&n.to_string(), &o.to_string())
                 .parse()
                 .unwrap(),
-            Op::Oct => self.convert_base(10, 8),
+            Op::Oct => self.convert_base(10, 8).unwrap(),
             Op::Bksp => self / 10,
         }
     }
