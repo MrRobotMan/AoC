@@ -39,19 +39,16 @@ fn part1(model: &[ModelItem]) -> usize {
 fn part2(model: &[ModelItem]) -> usize {
     let mut cur = HashSet::from([0]);
     let mut all = HashSet::from([0]);
-    loop {
-        let mut added = false;
-        cur = get_options(&cur, model)
+    while !cur.is_empty() {
+        let found = get_options(&cur, model)
             .into_iter()
             .filter(|v| v <= &9999)
-            .collect();
-        for v in cur.iter() {
-            if all.insert(*v) {
-                added = true;
+            .collect::<HashSet<_>>();
+        cur.clear();
+        for v in found {
+            if all.insert(v) {
+                cur.insert(v);
             };
-        }
-        if !added {
-            break;
         }
     }
     all.iter().sum::<usize>()
