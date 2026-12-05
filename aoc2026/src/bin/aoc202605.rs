@@ -36,14 +36,31 @@ fn part1(model: &[ModelItem]) -> usize {
     all.iter().sum::<usize>()
 }
 
-fn part2(_model: &[ModelItem]) -> String {
-    "Unsolved".into()
+fn part2(model: &[ModelItem]) -> usize {
+    let mut cur = HashSet::from([0]);
+    let mut all = HashSet::from([0]);
+    loop {
+        let mut added = false;
+        cur = get_options(&cur, model)
+            .into_iter()
+            .filter(|v| v <= &9999)
+            .collect();
+        for v in cur.iter() {
+            if all.insert(*v) {
+                added = true;
+            };
+        }
+        if !added {
+            break;
+        }
+    }
+    all.iter().sum::<usize>()
 }
 
 fn get_options(initial: &HashSet<usize>, options: &[Op]) -> HashSet<usize> {
     initial
         .iter()
-        .flat_map(|i| options.iter().map(|op| i.apply(op)).collect::<HashSet<_>>())
+        .flat_map(|i| options.iter().map(|op| i.apply(op)))
         .collect()
 }
 
@@ -139,6 +156,14 @@ mod test {
         let expected = 4268;
         let model = parse("[9] [*9] [/2] [1->9] [oct] [bksp]");
         let actual = part1(&model);
+        assert_eq!(expected, actual);
+    }
+
+    #[test]
+    fn rest_example2() {
+        let expected = 35332647;
+        let model = parse("[9] [*9] [/2] [1->9] [oct] [bksp]");
+        let actual = part2(&model);
         assert_eq!(expected, actual);
     }
 }
