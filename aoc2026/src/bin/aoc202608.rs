@@ -4,7 +4,10 @@ fn main() {
     println!("Parsing");
     let (seed, start, length) = parse(input);
     println!("Part 1: {}", part1(&seed, start, length));
-    println!("Part 2: {}", part2(&seed, start, length));
+    println!(
+        "Part 2: {}",
+        part1(&seed, start + 100_000_000_000_000, length)
+    );
 }
 
 type Model = (String, usize, usize);
@@ -45,10 +48,6 @@ fn part1(seed: &str, start: usize, length: usize) -> String {
     (start - 1..start - 1 + length)
         .map(|i| letter_at_pos(seed, i, &rounds))
         .collect()
-}
-
-fn part2(_seed: &str, _start: usize, _length: usize) -> String {
-    "Unsolved".into()
 }
 
 fn letter_at_pos<'a>(seed: &'a str, index: usize, rounds: &[usize]) -> &'a str {
