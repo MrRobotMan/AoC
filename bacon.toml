@@ -32,7 +32,7 @@ command = [
     "cargo", "test", 
     "--color", "always", 
     "--package", "aoc2026",
-    "--bin", "aoc202606",
+    "--bin", "aoc202607",
     "--", "--color", "always", # see https://github.com/Canop/bacon/issues/124
 ]
 need_stdout = true
@@ -59,7 +59,7 @@ on_success = "back" # so that we don't open the browser at each change
 command = [
     "cargo", "run",
     "--color", "always",
-    "--bin", "aoc202606",
+    "--bin", "aoc202607",
     "--", 
     # put launch parameters for your program behind a `--` separator
 ]
